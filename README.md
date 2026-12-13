@@ -22,3 +22,23 @@ The capstone project started with doing a code review of the original artifact f
 The original artifact is a weight tracking application for an Android device that I created in my CS-360 Mobile Architecture and Programming class in February 2026.  It allows a user to log into the application and track their weight over time against a goal.  The same original artifact was used for all three enhancements.
 
 [Original artifact files download](https://github.com/jwanagel-snhu/jwanagel-snhu.github.io/raw/refs/heads/main/cs360JonathanWanagelProjectThree.zip)
+
+## Enhancement One - Software Design and Engineering
+The original artifact is a full stack application with multiple screens and various logic to serve as a basis for my enhancement.  The artifact was enhanced by making a Windows version of the application written in C#.  For enhancement one, the components for the user interface, interaction logic, and data model showcase my skills around building a complete application for users that fulfill functional requirements.  It includes demonstrating skills in coding in C# and WPF to create the different screens of the application.
+
+This enhancement demonstrates:
+- Employ strategies for building collaborative environments that enable diverse audiences to support organizational decision-making in the field of computer science.
+  - Demonstrated through good application coding structure and practices so diverse audiences can understand the code to make changes.
+- Design, develop, and deliver professional-quality oral, written, and visual communications that are coherent, technically sound, and appropriately adapted to specific audiences and contexts.
+  - Demonstrated by the application user interface that shows professional-quality communications to the user.
+- Demonstrate an ability to use well-founded and innovative techniques, skills, and tools in computing practices for the purpose of implementing computer solutions that deliver value and accomplish industry-specific goals.
+  - Demonstrated by the re-writing of the application in a new language and operating system.
+- Develop a security mindset that anticipates adversarial exploits in software architecture and designs to expose potential vulnerabilities, mitigate design flaws, and ensure privacy and enhanced security of data and resources.
+  - Demonstrated by both proper secure coding practices and the login functionality protecting access to user data.
+
+
+## Enhancement Two - Algorithms and Data Structure
+
+
+## Enhancement Three - Databases
+
