@@ -36,6 +36,8 @@ This enhancement demonstrates:
 - Develop a security mindset that anticipates adversarial exploits in software architecture and designs to expose potential vulnerabilities, mitigate design flaws, and ensure privacy and enhanced security of data and resources.
   - Demonstrated by both proper secure coding practices and the login functionality protecting access to user data.
 
+[Download for enhancement one](https://github.com/jwanagel-snhu/jwanagel-snhu.github.io/raw/refs/heads/main/CS499-Milestone%20Two.zip)
+
 
 ## Enhancement Two - Algorithms and Data Structure
 
