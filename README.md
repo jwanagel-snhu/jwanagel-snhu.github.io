@@ -36,7 +36,8 @@ This enhancement demonstrates:
 - Develop a security mindset that anticipates adversarial exploits in software architecture and designs to expose potential vulnerabilities, mitigate design flaws, and ensure privacy and enhanced security of data and resources.
   - Demonstrated by both proper secure coding practices and the login functionality protecting access to user data.
 
-Reflection:
+**Reflection**
+
 During the process of enhancing my artifact, I learned more about developing user interfaces in C# to be able to properly adapt the functionality from the Android version.  For example, utilizing the ListView component for displaying the weight tracking history and comparing to how the RecyclerView worked in Android.  Some challenges I faced were figuring out how to pass values between the various screens and how to sort the values when populating the ListView.
 
 [Download for enhancement one](https://github.com/jwanagel-snhu/jwanagel-snhu.github.io/raw/refs/heads/main/CS499-Milestone%20Two.zip)
@@ -51,7 +52,8 @@ This enhancement demonstrates:
 - Demonstrate an ability to use well-founded and innovative techniques, skills, and tools in computing practices for the purpose of implementing computer solutions that deliver value and accomplish industry-specific goals.
   - Demonstrated by converting the analytics report requirements into an algorithm for calculating them.  Providing analytics capabilities is a common industry need for providing valuable insights to make decisions.
 
-Reflection:
+**Reflection**
+
 Some things I learned while making this enhancement were how to structure and test the algorithm implementation in C#.  For example, creating a dedicated class for the analytics algorithm code versus embedding in other places in the code such as the analytics report page.  Testing through the UI would have been very time consuming, so learning the details necessary for creating a unit testing project to implement many test cases to validate the algorithm’s implementation.  Some challenges were handling edge case details such as partial weeks of weight entries, and finding the algorithm for calculating an average incrementally.
 
 [Download for enhancement two](https://github.com/jwanagel-snhu/jwanagel-snhu.github.io/raw/refs/heads/main/CS499-Milestone%20Three.zip)
@@ -67,7 +69,8 @@ This enhancement demonstrates:
 - Develop a security mindset that anticipates adversarial exploits in software architecture and designs to expose potential vulnerabilities, mitigate design flaws, and ensure privacy and enhanced security of data and resources.
   - Demonstrated through using secure coding practices for storing passwords as a hash instead of the original password text.  This includes using a salt value and OWASP recommendations for using SHA256 with 600,000 iterations.
 
-Reflection:
+**Reflection**
+
 Some things I learned while making this enhancement were how to use MongoDB from Visual C# including how to connect to the database and make database update and retrieval operations.  I also learned how to hash passwords with secure practices in Visual C#.  The biggest challenge was adding the logic around creating and validating password hashes using .NET cryptographic libraries to follow the OWASP recommended practices.
 
 [Download for enhancement three](https://github.com/jwanagel-snhu/jwanagel-snhu.github.io/raw/refs/heads/main/CS499-Milestone%20Four.zip)
