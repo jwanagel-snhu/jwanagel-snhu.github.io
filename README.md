@@ -40,7 +40,15 @@ This enhancement demonstrates:
 
 
 ## Enhancement Two - Algorithms and Data Structure
+The original artifact included very basic analytics reporting capability in that you can see the history of the weights the user has entered but without any calculations across the data or across multiple users.  It allows users to enter data about their weight journey, and the collection of this data across users allows for making an enhancement in analytics reporting that requires algorithm and data structure complexity to process the data and provide the analytics report.  The components involved for this enhancement are the data collected for the users, and a new Analytics Report page that is accessible from the File menu.  There are also new data model classes to support the report, an analytics service class containing the algorithm for calculating the report, and a set of unit tests that validate the algorithm functionality.
 
+This enhancement demonstrates:
+- Design and evaluate computing solutions that solve a given problem using algorithmic principles and computer science practices and standards appropriate to its solution while managing the trade-offs involved in design choices.
+  - Demonstrated by the algorithm and data structures created to support the analytics report generation.  The algorithm was designed to have an O(n) time complexity considering n being the combined number of users and weight entry records.  It could also be considered O(u+w) if you separately considered u as number of users and w as number of weight entries.  This was achieved by using techniques such as extra variables to store working data, using an incremental average formula, and processing all of a user’s weight entry data in a single loop per user.
+- Demonstrate an ability to use well-founded and innovative techniques, skills, and tools in computing practices for the purpose of implementing computer solutions that deliver value and accomplish industry-specific goals.
+  - Demonstrated by converting the analytics report requirements into an algorithm for calculating them.  Providing analytics capabilities is a common industry need for providing valuable insights to make decisions. 
+
+[Download for enhancement two](https://github.com/jwanagel-snhu/jwanagel-snhu.github.io/raw/refs/heads/main/CS499-Milestone%20Three.zip)
 
 ## Enhancement Three - Databases
 
