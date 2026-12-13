@@ -17,3 +17,6 @@ The enhancements made include creating a Windows version of the application usin
 The capstone project started with doing a code review of the original artifact files.
 
 [Informal code review of original artifacts](https://1drv.ms/v/c/839a83f445f63ff9/IQA2Xzh5ERCIR4nIQHCUIN51AZkgjI7UsR-ggfDgdlCqv5Q?e=V2FLH8)
+
+## Original Artifact
+The original artifact is a weight tracking application for an Android device that I created in my CS-360 Mobile Architecture and Programming class in February 2026.  It allows a user to log into the application and track their weight over time against a goal.
