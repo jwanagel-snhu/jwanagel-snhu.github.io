@@ -1,1 +1,15 @@
-# jwanagel-snhu.github.io
+# Jonathan Wanagel CS-499 ePortfolio
+## Professional Self-Assessment
+As an experienced software engineering professional, the computer science program at SNHU has helped me strengthen my breadth and depth of skills.  Some example areas of new technical knowledge include hands-on experience with machine learning in CS-370, mobile application development in CS-360, 3D graphics in CS-330, and NoSQL databases in CS-465.  
+
+The program also enabled me to build on my mathematics knowledge with classes on Discrete Mathematics and Applied Linear Algebra.  Across many classes I was able to further develop my written communication skills through numerous writing assignments.
+
+Overall, the program coursework and developing this ePortfolio help showcase my strengths in building complex full-stack software applications that are secure and high quality.  My professional goal of being a highly technical engineering manager was further shaped through the technical training on current technologies.  My professional value of creating outstanding software products is supported by the program having a focus on high-quality engineering.  Keeping up technical skills even in management roles is important for ongoing employability in the tech industry.
+
+The program taught skills in using GitHub, Agile methodologies, and properly structuring and commenting code for better collaborating in a team environment, for example from CS-250 covering the Software Development Lifecycle.  There were class assignments that helped build stakeholder communication skills by writing documents for a simulated customer, such as class CS-465 which required writing a software design document for Travlr Getaways.  My class projects and this ePortfolio project required developing appropriate data structures and algorithms to efficiently solve problems, using good software engineering practices, and utilizing different database technologies, with examples being CS-300 on Data Structure and Algorithm analysis and design.  Software security was emphasized including class CS-305 on software security and incorporating security best practices into my ePortfolio project.
+
+## Portfolio Artifacts
+My portfolio artifacts represent three enhancements made to the full-stack mobile application I created in CS-360.  It is a weight-tracking application which allows a user to track their weight goal and progress made over time.  The three enhancements demonstrate an ability to make improvements in software engineering and design, data structures and algorithms, and databases.
+
+The enhancements made include creating a Windows version of the application using C# and WPF instead of Java, adding analytics reporting capability using an efficient algorithm with O(n) time complexity, and migrating the database from SQLite to MongoDB.  The enhancements also make the application better structured, with more code comments, and improved security.  Collectively these enhancements demonstrate a broad range of computer science abilities necessary for creating complete solutions.
+
