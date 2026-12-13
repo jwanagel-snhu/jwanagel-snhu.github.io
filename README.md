@@ -51,4 +51,14 @@ This enhancement demonstrates:
 [Download for enhancement two](https://github.com/jwanagel-snhu/jwanagel-snhu.github.io/raw/refs/heads/main/CS499-Milestone%20Three.zip)
 
 ## Enhancement Three - Databases
+The original artifact was written using SQLite for its database engine that stores all users including their weight goal and weight entries.  Since the application utilizes a relational database engine for persistent storage of all data, the enhancement can demonstrate using NoSQL for that purpose.  The specific components involved include the data model classes and database repository class with the methods for interacting with the database.  The artifact was improved by rewriting the application to use MongoDB as a NoSQL database for storage and storing the user passwords as a secure hash value for better security.
 
+This enhancement demonstrates:
+- Design and evaluate computing solutions that solve a given problem using algorithmic principles and computer science practices and standards appropriate to its solution while managing the trade-offs involved in design choices.
+  - Demonstrated by designing the NoSQL database schema to be an appropriate conversion from the relational database tables to store the applications data.
+- Demonstrate an ability to use well-founded and innovative techniques, skills, and tools in computing practices for the purpose of implementing computer solutions that deliver value and accomplish industry-specific goals.
+  - Demonstrated through implementing the new database schema and database coding skills to convert the application database logic from using a relational database to a NoSQL database.  Both relational and NoSQL databases are commonly used in industry applications.
+- Develop a security mindset that anticipates adversarial exploits in software architecture and designs to expose potential vulnerabilities, mitigate design flaws, and ensure privacy and enhanced security of data and resources.
+  - Demonstrated through using secure coding practices for storing passwords as a hash instead of the original password text.  This includes using a salt value and OWASP recommendations for using SHA256 with 600,000 iterations.
+
+[Download for enhancement three](https://github.com/jwanagel-snhu/jwanagel-snhu.github.io/raw/refs/heads/main/CS499-Milestone%20Four.zip)
