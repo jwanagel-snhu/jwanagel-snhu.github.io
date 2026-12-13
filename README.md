@@ -13,3 +13,7 @@ My portfolio artifacts represent three enhancements made to the full-stack mobil
 
 The enhancements made include creating a Windows version of the application using C# and WPF instead of Java, adding analytics reporting capability using an efficient algorithm with O(n) time complexity, and migrating the database from SQLite to MongoDB.  The enhancements also make the application better structured, with more code comments, and improved security.  Collectively these enhancements demonstrate a broad range of computer science abilities necessary for creating complete solutions.
 
+## Code Review
+The capstone project started with doing a code review of the original artifact files.
+
+[Informal code review of original artifacts](https://1drv.ms/v/c/839a83f445f63ff9/IQA2Xzh5ERCIR4nIQHCUIN51AZkgjI7UsR-ggfDgdlCqv5Q?e=V2FLH8)
