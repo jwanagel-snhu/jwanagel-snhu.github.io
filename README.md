@@ -63,11 +63,11 @@ The original artifact was written using SQLite for its database engine that stor
 
 This enhancement demonstrates:
 - Design and evaluate computing solutions that solve a given problem using algorithmic principles and computer science practices and standards appropriate to its solution while managing the trade-offs involved in design choices.
-  - Demonstrated by designing the NoSQL database schema to be an appropriate conversion from the relational database tables to store the applications data.
+  - Demonstrated by designing the NoSQL database schema to be an appropriate conversion from the relational database tables to store the application's data.
 - Demonstrate an ability to use well-founded and innovative techniques, skills, and tools in computing practices for the purpose of implementing computer solutions that deliver value and accomplish industry-specific goals.
   - Demonstrated through implementing the new database schema and database coding skills to convert the application database logic from using a relational database to a NoSQL database.  Both relational and NoSQL databases are commonly used in industry applications.
 - Develop a security mindset that anticipates adversarial exploits in software architecture and designs to expose potential vulnerabilities, mitigate design flaws, and ensure privacy and enhanced security of data and resources.
-  - Demonstrated through using secure coding practices for storing passwords as a hash instead of the original password text.  This includes using a salt value and OWASP recommendations for using SHA256 with 600,000 iterations.
+  - Demonstrated through using secure coding practices for storing passwords as a hash instead of the original password text.  This includes using a salt value and OWASP recommendations for using PBKDF2 SHA256 with 600,000 iterations ([OWASP Recommendation](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)).
 
 **Reflection**
 
